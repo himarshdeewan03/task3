@@ -1,8 +1,7 @@
 # Dataset Analysis
 
 **Name:** Himarsh Deewan  
-**Roll Number:** 26UCS207  
-**Domain:** AI/ML  
+**Roll Number:** 26UCS207 
 **Task:** 3
 
 ## About
